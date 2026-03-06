@@ -1,4 +1,4 @@
-from Cine import *
+from models import *
 from datetime import datetime
 
 def ejecutar_pruebas():
@@ -93,3 +93,4 @@ def ejecutar_pruebas():
 
 if __name__ == "__main__":
     ejecutar_pruebas()
+
