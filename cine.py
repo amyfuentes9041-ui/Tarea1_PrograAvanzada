@@ -157,4 +157,4 @@ class Reserva:
         print(f"\n--- TICKET #{self.id_reserva} ---")
         print(f"Usuario: {self.usuario.nombre}\nPelicula: {self.funcion.pelicula.titulo}")
         print(f"Asientos: {self.asientos}\nTotal: ${self.monto_total}")
-        print("-" * 20)        
+        print("-" * 20)     
